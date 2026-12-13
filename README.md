@@ -2,6 +2,14 @@
 
 Generates strong random passwords in the browser.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Uses the Web Crypto API for randomness
